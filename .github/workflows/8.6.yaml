@@ -25,7 +25,7 @@ jobs:
           build-args: |
             PHP_BASE_IMAGE=brabholdsa/php:8.6-cli
             PHP_VERSION=8.6
-            NODE_VERSION=24.18.0
+            NODE_VERSION=26.14.0
           push: true
           tags: brabholdsa/php-dev:8.6-cli
 
@@ -35,7 +35,7 @@ jobs:
           build-args: |
             PHP_BASE_IMAGE=brabholdsa/php:8.6-cli-imagick
             PHP_VERSION=8.6
-            NODE_VERSION=24.18.0
+            NODE_VERSION=26.14.0
           push: true
           tags: brabholdsa/php-dev:8.6-cli-imagick
 
@@ -45,7 +45,7 @@ jobs:
           build-args: |
             PHP_BASE_IMAGE=brabholdsa/php:8.6-apache
             PHP_VERSION=8.6
-            NODE_VERSION=24.18.0
+            NODE_VERSION=26.14.0
           push: true
           tags: brabholdsa/php-dev:8.6-apache
 
@@ -55,6 +55,6 @@ jobs:
           build-args: |
             PHP_BASE_IMAGE=brabholdsa/php:8.6-apache-imagick
             PHP_VERSION=8.6
-            NODE_VERSION=24.18.0
+            NODE_VERSION=26.14.0
           push: true
           tags: brabholdsa/php-dev:8.6-apache-imagick
